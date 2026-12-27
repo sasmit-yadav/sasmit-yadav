@@ -28,16 +28,17 @@ Hi, I'm Sasmit. Each product below answers one question. Each repo says how well
 - **Hexamap Solutions**, 2026. Taught models to find rooftops and power transformers in drone photos. For transformers, false alarms fell from 40% of detections to 6.5%.
 - **Edaco Cloud**, 2025. Built the platform their team uses to make Azure chatbots.
 
-## Hackathons and awards
+## Hackathons, awards and certificates
 
 - **HackArena 2.0**, top 20 among 500+ teams
 - **Code for Bharat**, top 35 among 1,000+ teams
 - **Innovate 3.0**, top 82
 - **NPTEL silver medal**, Machine Learning for Earth System Sciences, IIT Kharagpur
+- **Claude Academy**, [AI Fluency: Framework and Foundations](https://academy.claude.com/verify/a073f764b7173514a396b3408dc835c8) and [Claude 101](https://academy.claude.com/verify/618ccc36c80e3c61a48c1d6c6277ff70)
 
 ## AI stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-333333?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![LLM Agents](https://img.shields.io/badge/LLM%20Agents-5B4BA8?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-5B4BA8?style=flat-square) ![Tool Calling](https://img.shields.io/badge/Tool%20Calling-5B4BA8?style=flat-square) ![LLM Evals](https://img.shields.io/badge/LLM%20Evals-5B4BA8?style=flat-square) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5B4BA8?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-333333?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![LLM Agents](https://img.shields.io/badge/LLM%20Agents-5B4BA8?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-5B4BA8?style=flat-square) ![Tool Calling](https://img.shields.io/badge/Tool%20Calling-5B4BA8?style=flat-square) ![LLM Evals](https://img.shields.io/badge/LLM%20Evals-5B4BA8?style=flat-square) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5B4BA8?style=flat-square)
 
 ## Web, data and cloud
 
