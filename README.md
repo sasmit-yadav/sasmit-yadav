@@ -7,26 +7,38 @@
   </picture>
 </a>
 
-Hi, I'm Sasmit. My portfolio shows the finished products. This page is for people who want to see the code: the question behind each project, and the files worth opening first.
+Hi, I'm Sasmit. Each product below answers one question. Each repo says how well it does, and where it still fails.
 
 **[Portfolio](https://portfolio.sasmit.me)** · **[Resume](https://portfolio.sasmit.me/Sasmit_Yadav_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sasmit-yadav)** · **[Email](mailto:sasmityadav25@gmail.com)**
 
-### Fires: where will fields burn next?
+## Live now
 
-**[Parali Watch](https://github.com/sasmit-yadav/paraliWatch)** has to beat common sense before it is useful, so the repo compares its forecast with the best simple rule, season by season. The experiments that failed are written up too.
+<p>
+  <a href="https://parali.sasmit.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parali-dark.png"><img src="assets/card-parali-light.png" width="272" alt="Parali Watch: 44% of fires fell in the 10% of areas it flagged. The best simple rule got 37.6%."></picture></a>
+  <a href="https://locatium.sasmit.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-locatium-dark.png"><img src="assets/card-locatium-light.png" width="272" alt="LOCATIUM: 59,308 land rates on one map, read from scanned government PDFs."></picture></a>
+  <a href="https://veilproof.tech/demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-veilproof-dark.png"><img src="assets/card-veilproof-light.png" width="272" alt="VeilProof: 35 of 35 attacks blocked from four kinds of bot. A fifth bot still gets past it."></picture></a>
+</p>
 
-Start with [how the model was chosen](https://github.com/sasmit-yadav/paraliWatch/blob/main/docs/MODEL_SELECTION.md), [every result](https://github.com/sasmit-yadav/paraliWatch/blob/main/eval/RESULTS.md) or [the MCP server](https://github.com/sasmit-yadav/paraliWatch/blob/main/parali/agents/mcp_server.py). Then [open the map](https://parali.sasmit.me).
+- **[Parali Watch](https://github.com/sasmit-yadav/paraliWatch)** uses satellite data to say where fields are likely to burn over the next 3 days. Read [how I picked the model](https://github.com/sasmit-yadav/paraliWatch/blob/main/docs/MODEL_SELECTION.md) and [every result](https://github.com/sasmit-yadav/paraliWatch/blob/main/eval/RESULTS.md).
+- **[LOCATIUM](https://github.com/sasmit-yadav/locatium-showcase)** shows what a plot in Haryana is good for, its official rate and its risks. Its assistant drops or rewrites any number it cannot back with a source.
+- **[VeilProof](https://github.com/sasmit-yadav/smartcaptcha)** spots bots by how they move and type. Read [the attack scripts](https://github.com/sasmit-yadav/smartcaptcha/tree/main/tools/redteam) and [the browser SDK](https://github.com/sasmit-yadav/smartcaptcha/tree/main/sdk/src).
 
-### Bots: is this visitor a person?
+## Internships
 
-**[VeilProof](https://github.com/sasmit-yadav/smartcaptcha)** comes with the bots I use to attack it. In the latest test one of them got through all 10 times, and the README says so.
+- **Hexamap Solutions**, 2026. Taught models to find rooftops and power transformers in drone photos. For transformers, false alarms fell from 40% of detections to 6.5%.
+- **Edaco Cloud**, 2025. Built the platform their team uses to make Azure chatbots.
 
-Start with [the attack scripts](https://github.com/sasmit-yadav/smartcaptcha/tree/main/tools/redteam), [the browser SDK](https://github.com/sasmit-yadav/smartcaptcha/tree/main/sdk/src) or [the model code](https://github.com/sasmit-yadav/smartcaptcha/tree/main/ml-train/ml). Then [try to fool it](https://veilproof.tech/demo).
+## Hackathons and awards
 
-### Land: is this plot worth buying?
+- **HackArena 2.0**, top 20 among 500+ teams
+- **Code for Bharat**, top 35 among 1,000+ teams
+- **Innovate 3.0**, top 82
+- **NPTEL silver medal**, Machine Learning for Earth System Sciences, IIT Kharagpur
 
-**[LOCATIUM](https://locatium.sasmit.me)** answers that for Haryana. I trained price models for it, but they were not good enough to trust with someone's savings, so the score is a formula that buyers can check. The code is private. The app is open to try.
+## AI stack
 
-### Code you won't find here
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=ultralytics&logoColor=white) ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-333333?style=flat-square&logo=modelcontextprotocol&logoColor=white) ![LLM Agents](https://img.shields.io/badge/LLM%20Agents-5B4BA8?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-5B4BA8?style=flat-square) ![Tool Calling](https://img.shields.io/badge/Tool%20Calling-5B4BA8?style=flat-square) ![LLM Evals](https://img.shields.io/badge/LLM%20Evals-5B4BA8?style=flat-square) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5B4BA8?style=flat-square)
 
-Some of my work belongs to the companies I interned with. At **Hexamap Solutions** (2026) I turned drone photos into map layers with PyTorch. At **Edaco Cloud** (2025) I built the platform their team uses to make chatbots.
+## Web, data and cloud
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Next.js](https://img.shields.io/badge/Next.js-333333?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-333333?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white) ![MapLibre](https://img.shields.io/badge/MapLibre-396CB2?style=flat-square&logo=maplibre&logoColor=white) ![QGIS](https://img.shields.io/badge/QGIS-589632?style=flat-square&logo=qgis&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-333333?style=flat-square&logo=vercel&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
