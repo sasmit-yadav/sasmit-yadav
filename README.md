@@ -19,8 +19,8 @@ Hi, I'm Sasmit. Each product below answers one question. Each repo says how well
   <a href="https://veilproof.tech/demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-veilproof-dark.png"><img src="assets/card-veilproof-light.png" width="272" alt="VeilProof: 35 of 35 attacks blocked from four kinds of bot. A fifth bot still gets past it."></picture></a>
 </p>
 
-- **[Parali Watch](https://github.com/sasmit-yadav/paraliWatch)** uses satellite data to say where fields are likely to burn over the next 3 days. Read [how I picked the model](https://github.com/sasmit-yadav/paraliWatch/blob/main/docs/MODEL_SELECTION.md) and [every result](https://github.com/sasmit-yadav/paraliWatch/blob/main/eval/RESULTS.md).
-- **[LOCATIUM](https://github.com/sasmit-yadav/locatium-showcase)** shows what a plot in Haryana is good for, its official rate and its risks. Its assistant drops or rewrites any number it cannot back with a source.
+- **[Parali Watch](https://github.com/sasmit-yadav/paraliWatch)** uses satellite data to say where fields are likely to burn over the next 3 days. Read [every result](https://github.com/sasmit-yadav/paraliWatch/blob/main/eval/RESULTS.md).
+- **[LOCATIUM](https://github.com/sasmit-yadav/locatium)** shows what a plot in Haryana is good for, its official rate and its risks. Its assistant drops or rewrites any number it cannot back with a source.
 - **[VeilProof](https://github.com/sasmit-yadav/smartcaptcha)** spots bots by how they move and type. Read [the attack scripts](https://github.com/sasmit-yadav/smartcaptcha/tree/main/tools/redteam) and [the browser SDK](https://github.com/sasmit-yadav/smartcaptcha/tree/main/sdk/src).
 
 ## Internships
