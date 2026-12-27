@@ -3,24 +3,30 @@
     <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light.png">
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
-    <img src="assets/banner-light.webp" width="100%" alt="I build software and put it online. The same 1,911 pieces form a crop-fire map for Parali Watch, a land score for LOCATIUM and a pointer path for VeilProof.">
+    <img src="assets/banner-light.webp" width="100%" alt="Fires. Land. Bots. The problems behind my three live products. One set of small pieces turns from a crop-fire map into a land score, then into a mouse path.">
   </picture>
 </a>
 
-I'm Sasmit, a computer science student at JIIT Noida, graduating in 2028. I build the whole product, put it online, then measure how well it works and say where it doesn't.
+Hi, I'm Sasmit. My portfolio shows the finished products. This page is for people who want to see the code: the question behind each project, and the files worth opening first.
 
 **[Portfolio](https://portfolio.sasmit.me)** · **[Resume](https://portfolio.sasmit.me/Sasmit_Yadav_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/sasmit-yadav)** · **[Email](mailto:sasmityadav25@gmail.com)**
 
-### Live products
+### Fires: where will fields burn next?
 
-**[LOCATIUM](https://locatium.sasmit.me)** checks any plot in Haryana before you buy it: suitability, official rate, risks and total cost. It has 57 map layers, more than 59,000 land-rate records, and an assistant that shows its sources.<br><sub>React, Node.js, PostGIS, FastAPI, Docker, Azure</sub>
+**[Parali Watch](https://github.com/sasmit-yadav/paraliWatch)** has to beat common sense before it is useful, so the repo compares its forecast with the best simple rule, season by season. The experiments that failed are written up too.
 
-**[VeilProof](https://veilproof.tech)** stops bots without asking people to solve a puzzle. In my test on 27 December 2026 it blocked 35 of 35 runs across four bot types, and 0 of 10 from a bot built specifically to beat it.<br><sub>TypeScript, Next.js, FastAPI, PostgreSQL, scikit-learn, Cloudflare · [Demo](https://veilproof.tech/demo), [code](https://github.com/sasmit-yadav/smartcaptcha), [npm](https://www.npmjs.com/package/veilproof)</sub>
+Start with [how the model was chosen](https://github.com/sasmit-yadav/paraliWatch/blob/main/docs/MODEL_SELECTION.md), [every result](https://github.com/sasmit-yadav/paraliWatch/blob/main/eval/RESULTS.md) or [the MCP server](https://github.com/sasmit-yadav/paraliWatch/blob/main/parali/agents/mcp_server.py). Then [open the map](https://parali.sasmit.me).
 
-**[Parali Watch](https://parali.sasmit.me)** forecasts where crop-residue fires are likely in Punjab and Haryana over the next 3 days. Across the 2026 season, checking its top 10% of areas would have covered 44.0% of the fires that followed, against 37.6% for the best simple rule.<br><sub>Python, FastAPI, LightGBM, PyTorch, MLflow, satellite data · [Code](https://github.com/sasmit-yadav/paraliWatch), [results](https://github.com/sasmit-yadav/paraliWatch/blob/main/eval/RESULTS.md)</sub>
+### Bots: is this visitor a person?
 
-### Experience
+**[VeilProof](https://github.com/sasmit-yadav/smartcaptcha)** comes with the bots I use to attack it. In the latest test one of them got through all 10 times, and the README says so.
 
-**Hexamap Solutions**, Software Engineering Intern, GeoAI, 2026. I built five computer vision pipelines for drone imagery in eight weeks, and raised detection precision from 59.9% to 93.5%.
+Start with [the attack scripts](https://github.com/sasmit-yadav/smartcaptcha/tree/main/tools/redteam), [the browser SDK](https://github.com/sasmit-yadav/smartcaptcha/tree/main/sdk/src) or [the model code](https://github.com/sasmit-yadav/smartcaptcha/tree/main/ml-train/ml). Then [try to fool it](https://veilproof.tech/demo).
 
-**Edaco Cloud**, Software Intern, Azure AI Services, 2025. I built the firm's no-code chatbot platform, plus Azure bots for web, Slack, Telegram and Alexa.
+### Land: is this plot worth buying?
+
+**[LOCATIUM](https://locatium.sasmit.me)** answers that for Haryana. I trained price models for it, but they were not good enough to trust with someone's savings, so the score is a formula that buyers can check. The code is private. The app is open to try.
+
+### Code you won't find here
+
+Some of my work belongs to the companies I interned with. At **Hexamap Solutions** (2026) I turned drone photos into map layers with PyTorch. At **Edaco Cloud** (2025) I built the platform their team uses to make chatbots.
