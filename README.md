@@ -23,14 +23,6 @@ Hi, I'm Sasmit. Each product below answers one question. Each repo says how well
 - **[LOCATIUM](https://github.com/sasmit-yadav/locatium)** shows what a plot in Haryana is good for, its official rate and its risks. Its assistant drops or rewrites any number it cannot back with a source.
 - **[VeilProof](https://github.com/sasmit-yadav/smartcaptcha)** spots bots by how they move and type. Read [the attack scripts](https://github.com/sasmit-yadav/smartcaptcha/tree/main/tools/redteam) and [the browser SDK](https://github.com/sasmit-yadav/smartcaptcha/tree/main/sdk/src).
 
-## Open source
-
-Three fixes I contributed that are now merged.
-
-- [docx #4095](https://github.com/dolanmiu/docx/pull/4095) preserves right-to-left text direction when converting HTML to Word.
-- [Folium #2551](https://github.com/python-visualization/folium/pull/2551) lets developers use custom JavaScript to draw marker cluster icons.
-- [Dreamshift #8762](https://github.com/dreamshiftdev/dreamshift/pull/8762) distinguishes a timed-out command from one that never ran.
-
 ## Internships
 
 - **Hexamap Solutions**, 2026. Taught models to find rooftops and power transformers in drone photos. For transformers, false alarms fell from 40% of detections to 6.5%.
