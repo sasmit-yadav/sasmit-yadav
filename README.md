@@ -16,7 +16,7 @@ Hi, I'm Sasmit. Each product below answers one question. Each repo says how well
 <p>
   <a href="https://parali.sasmit.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-parali-dark.png"><img src="assets/card-parali-light.png" width="272" alt="Parali Watch: 44% of fires fell in the 10% of areas it flagged. The best simple rule got 37.6%."></picture></a>
   <a href="https://locatium.sasmit.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-locatium-dark.png"><img src="assets/card-locatium-light.png" width="272" alt="LOCATIUM: 59,308 land rates on one map, read from scanned government PDFs."></picture></a>
-  <a href="https://veilproof.tech/demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-veilproof-dark.png"><img src="assets/card-veilproof-light.png" width="272" alt="VeilProof: 35 of 35 attacks blocked from four kinds of bot. A fifth bot still gets past it."></picture></a>
+  <a href="https://veilproof.tech/demo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-veilproof-dark.png"><img src="assets/card-veilproof-light.png" width="272" alt="VeilProof: 35 of 35 attacks blocked from four kinds of bot."></picture></a>
 </p>
 
 - **[Parali Watch](https://github.com/sasmit-yadav/paraliWatch)** uses satellite data to say where fields are likely to burn over the next 3 days. Read [every result](https://github.com/sasmit-yadav/paraliWatch/blob/main/eval/RESULTS.md).
